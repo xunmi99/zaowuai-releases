@@ -1,0 +1,10 @@
+{
+  "version": "1.0.14",
+  "notes": "造物AI 1.0.14 短剧分镜试用版。Windows x64 精简离线安装包，内置更新源。",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.14/zaowuai-1.0.14-x64-setup-update.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUphM25UY2o5b2R4QlNldWordFdaakVkVlVNU2NDakxoR3hQbkNZNUpCTXVKREJoUFBvWG9ZcGRUVlhsaks1ajlMVHZsWXBmcVoydC8wQnpjZmlzVVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1MjQ0CWZpbGU6emFvd3VhaS0xLjAuMTQteDY0LXNldHVwLXVwZGF0ZS5leGUJdmVyc2lvbjoxLjAuMTQKYzEyVHFCVEE0QnpzZ0dVUDRJZFE5QVA4RWVzZFYzUEc2azhGN1FMSk55VWFCVlhCM2JwbDNJcTY1dzhMUTJ2QmVtZm0rVkFLdzd4bXgyblFxblpTQ2c9PQo="
+    }
+  }
+}
