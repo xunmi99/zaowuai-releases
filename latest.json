@@ -1,10 +1,10 @@
 {
-  "version": "1.0.20",
-  "notes": "改进 Ornith GGUF 本地模型导入和准备流程，处理配套视觉投影文件，并改进准备缓存校验。",
+  "version": "1.0.21",
+  "notes": "修复 Ornith 等模型自动准备时报出 --kv fp32 参数无效的问题，自动准备沿用引擎原有的 KV 精度。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.20/zaowuai-1.0.20-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUxidU4yUUV3b2c4azZHdFdGZVArZVlKTTJFYmZVemJYZnV1bGRwb2dyaW1Dd3JsamU1THlRQ3hZcTh2ZE5VenpIRnd1QTl1UUIvWUQ2L0RrUjhRcndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0MzQ0CWZpbGU6emFvd3VhaS0xLjAuMjAteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMApKdDVySWJ0K1dmNVJXZktrQS81MGhCamNNeHNEOExxZFlqVjgrc1hIaVNOWmtDNm5IQlhIYnI1bFpwaDEwZE1nbnFiUnJncnJaT1JJZ1FFdmlvc3BEQT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.21/zaowuai-1.0.21-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcVBOZ0hidmN3Uk00cVdqNjFSMVlQOVluaGJqVjNpSlpoZ0h0WmlSeSsyOTU1WUE4dkp0NnlCTW96cG5mUTlqMUNwTVd6WlNURzUvTm9GdHF2YUN5UWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NTU5CWZpbGU6emFvd3VhaS0xLjAuMjEteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMQowYkg2WXdPa05zVXFsemRjWWRZS2Zhb1JiRUhTeVI5cU5VV2hJTDk3T25UdjI5K1JHRlowZWZ5QnhpK0RkMExNcXN4ZGIvclVVV052bVdtRitScDNEZz09Cg=="
     }
   }
 }
