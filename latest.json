@@ -1,10 +1,10 @@
 {
-  "version": "1.0.18",
-  "notes": "更新服务恢复使用 GitHub Releases 和镜像。1.0.17 用户可以通过原入口下载本次迁移更新。",
+  "version": "1.0.19",
+  "notes": "新增桌面端微信扫码登录，更新 MiniMax H3 快速生图工作流，并改进短剧与媒体处理。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.18/zaowuai-1.0.18-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUVpOThUZU1SSG9TdHl6Ynptekk0WjhwK2NXbWNIMW1SR05uSmU5YmNTZ09KTnhyM3VnTWdpR1ZrYi9aYVRzM0cveTVhaFFiME02NVdva2NJVGJ1MXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc5MDA3CWZpbGU6emFvd3VhaS0xLjAuMTgteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xOApKZEhHTWZ5dEVoSkNxOXQrZzZuckZDcElqZXZySHNoWW80S2ZlS08vbDY5c3J1aDdoNVJFNVRWZWNZeThoaWhRUVFBcTlYajZmSTIxQS85TnE1M3VBZz09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.19/zaowuai-1.0.19-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUF1WEt5L0hBd0hMRVc2dUo4UWd6ZkIyT0ZYTEh5UEw5aXBxczJXNTcwaFBXeDJua1RUVVRYa0EySkN3Y0RkU2JVeTJOTXRFQTYrRGc1MmFvSkI5c1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkxNjIxCWZpbGU6emFvd3VhaS0xLjAuMTkteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xOQpyb2tGbWdBN3RLaUd4blh3eXYrVW9oTkVhYkljYjlRUkdXQVhIRGppT2k1QUhpY2ZWTU82QUJoYXF5QjZISU1WY3B3dFUvamt2ZXZYNHhHNjU2UnpEQT09Cg=="
     }
   }
 }
