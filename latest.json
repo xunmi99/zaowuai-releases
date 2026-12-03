@@ -1,10 +1,10 @@
 {
-  "version": "1.0.16",
-  "notes": "启动自动检查更新，设置入口提示新版。支持镜像和 GitHub 备用下载，软件内显示下载进度和签名验证状态。",
+  "version": "1.0.17",
+  "notes": "更新服务迁移到阿里云广州 OSS。新版打开软件即可自动检查更新，也可在设置中查看下载进度与签名验证状态。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.16/zaowuai-1.0.16-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUJCT3k2Vnl3blZPWkRJUkdDQVNZYTkxR0pnbmliVXB5NFN3aVh0bHFIOURxaXE4Ym1iTm1yRk1KdzQ3SjJsaDY5UFhkRnZpODl5cVllWmpiQWNvU1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYzMjEwCWZpbGU6emFvd3VhaS0xLjAuMTYteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNgpjR1lXRXlzaDVRajdqaU9ZOHMvWlhsbUJrL0hvUXIxU2xzMlZvWE03UWg1OWpMRmlocHRjd3ZobDFoZFplb05VV2hVRWRuOWhzUjZRYm1UMEt6NnpEUT09Cg=="
+      "url": "https://zaowuai-updates-xunmi99.oss-cn-guangzhou.aliyuncs.com/releases/1.0.17/zaowuai-1.0.17-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUlURis1cmM2RkhDR1JPbGV1dElFQWovRUc5RlF1U1VVdk40TTNleSttQnV3VjZhL3ROUEdBdk5OVlRYamV6RE0yS3VkWld1OTlPZVk5QmwvQlpTemc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjc2NjczCWZpbGU6emFvd3VhaS0xLjAuMTcteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNwpKblRsRUpGYXlWWTRXWG8zcEp2ZzRjRnU3NFppVlhVMjZRdGhaamx3cWl2K1N0OTZwKzRvUDJnaTlFeXUxSzdObFAraHVMNEYyWEJ3TEhadUgrRFVBQT09Cg=="
     }
   }
 }
