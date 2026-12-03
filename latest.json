@@ -1,10 +1,10 @@
 {
-  "version": "1.0.15",
-  "notes": "升级 H3 v2 分镜、关键帧和视频提示词。单图优先，跨机位四宫格按时间码硬切，多格固定道具保持一致。",
+  "version": "1.0.16",
+  "notes": "启动自动检查更新，设置入口提示新版。支持镜像和 GitHub 备用下载，软件内显示下载进度和签名验证状态。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.15/zaowuai-1.0.15-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUxGL1dpbGFxTFIwZHhDMWo5bEtDeGVYeUZ0azZyUk5FWThOL0ZSZjdhUzV3d2xMMXlhS0NOTUYvVXhienF4citLL0QxWVlHTkxjdzF5VVFSemhoc1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYxMzEzCWZpbGU6emFvd3VhaS0xLjAuMTUteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNQpGLzlBVlpVYXBmTmlldUpkOXFLUlNBaVZOSHJoN25jMVY5RXBHS0dvK3FYZ3l6TnRGU05ZaTNJMlRWdnVXcHNoeVlBMm5ESFR3RmUzc1B1N25LNnREZz09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.16/zaowuai-1.0.16-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUJCT3k2Vnl3blZPWkRJUkdDQVNZYTkxR0pnbmliVXB5NFN3aVh0bHFIOURxaXE4Ym1iTm1yRk1KdzQ3SjJsaDY5UFhkRnZpODl5cVllWmpiQWNvU1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYzMjEwCWZpbGU6emFvd3VhaS0xLjAuMTYteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNgpjR1lXRXlzaDVRajdqaU9ZOHMvWlhsbUJrL0hvUXIxU2xzMlZvWE03UWg1OWpMRmlocHRjd3ZobDFoZFplb05VV2hVRWRuOWhzUjZRYm1UMEt6NnpEUT09Cg=="
     }
   }
 }
