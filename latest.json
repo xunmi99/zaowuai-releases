@@ -1,10 +1,10 @@
 {
-  "version": "1.0.19",
-  "notes": "新增桌面端微信扫码登录，更新 MiniMax H3 快速生图工作流，并改进短剧与媒体处理。",
+  "version": "1.0.20",
+  "notes": "改进 Ornith GGUF 本地模型导入和准备流程，处理配套视觉投影文件，并改进准备缓存校验。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.19/zaowuai-1.0.19-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUF1WEt5L0hBd0hMRVc2dUo4UWd6ZkIyT0ZYTEh5UEw5aXBxczJXNTcwaFBXeDJua1RUVVRYa0EySkN3Y0RkU2JVeTJOTXRFQTYrRGc1MmFvSkI5c1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkxNjIxCWZpbGU6emFvd3VhaS0xLjAuMTkteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xOQpyb2tGbWdBN3RLaUd4blh3eXYrVW9oTkVhYkljYjlRUkdXQVhIRGppT2k1QUhpY2ZWTU82QUJoYXF5QjZISU1WY3B3dFUvamt2ZXZYNHhHNjU2UnpEQT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.20/zaowuai-1.0.20-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUxidU4yUUV3b2c4azZHdFdGZVArZVlKTTJFYmZVemJYZnV1bGRwb2dyaW1Dd3JsamU1THlRQ3hZcTh2ZE5VenpIRnd1QTl1UUIvWUQ2L0RrUjhRcndZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE0MzQ0CWZpbGU6emFvd3VhaS0xLjAuMjAteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMApKdDVySWJ0K1dmNVJXZktrQS81MGhCamNNeHNEOExxZFlqVjgrc1hIaVNOWmtDNm5IQlhIYnI1bFpwaDEwZE1nbnFiUnJncnJaT1JJZ1FFdmlvc3BEQT09Cg=="
     }
   }
 }
