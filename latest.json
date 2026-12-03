@@ -1,10 +1,10 @@
 {
-  "version": "1.0.14",
-  "notes": "造物AI 1.0.14 短剧分镜试用版。Windows x64 精简离线安装包，内置更新源。",
+  "version": "1.0.15",
+  "notes": "升级 H3 v2 分镜、关键帧和视频提示词。单图优先，跨机位四宫格按时间码硬切，多格固定道具保持一致。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.14/zaowuai-1.0.14-x64-setup-update.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUphM25UY2o5b2R4QlNldWordFdaakVkVlVNU2NDakxoR3hQbkNZNUpCTXVKREJoUFBvWG9ZcGRUVlhsaks1ajlMVHZsWXBmcVoydC8wQnpjZmlzVVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA1MjQ0CWZpbGU6emFvd3VhaS0xLjAuMTQteDY0LXNldHVwLXVwZGF0ZS5leGUJdmVyc2lvbjoxLjAuMTQKYzEyVHFCVEE0QnpzZ0dVUDRJZFE5QVA4RWVzZFYzUEc2azhGN1FMSk55VWFCVlhCM2JwbDNJcTY1dzhMUTJ2QmVtZm0rVkFLdzd4bXgyblFxblpTQ2c9PQo="
+      "url": "https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.15/zaowuai-1.0.15-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUxGL1dpbGFxTFIwZHhDMWo5bEtDeGVYeUZ0azZyUk5FWThOL0ZSZjdhUzV3d2xMMXlhS0NOTUYvVXhienF4citLL0QxWVlHTkxjdzF5VVFSemhoc1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYxMzEzCWZpbGU6emFvd3VhaS0xLjAuMTUteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4xNQpGLzlBVlpVYXBmTmlldUpkOXFLUlNBaVZOSHJoN25jMVY5RXBHS0dvK3FYZ3l6TnRGU05ZaTNJMlRWdnVXcHNoeVlBMm5ESFR3RmUzc1B1N25LNnREZz09Cg=="
     }
   }
 }
