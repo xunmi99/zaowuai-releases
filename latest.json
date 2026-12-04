@@ -1,10 +1,10 @@
 {
-  "version": "1.0.21",
-  "notes": "修复 Ornith 等模型自动准备时报出 --kv fp32 参数无效的问题，自动准备沿用引擎原有的 KV 精度。",
+  "version": "1.0.22",
+  "notes": "改进短剧四视图候选图审查及音频处理，工作流可按支持的取值范围设置随机种子。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.21/zaowuai-1.0.21-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcVBOZ0hidmN3Uk00cVdqNjFSMVlQOVluaGJqVjNpSlpoZ0h0WmlSeSsyOTU1WUE4dkp0NnlCTW96cG5mUTlqMUNwTVd6WlNURzUvTm9GdHF2YUN5UWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE1NTU5CWZpbGU6emFvd3VhaS0xLjAuMjEteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMQowYkg2WXdPa05zVXFsemRjWWRZS2Zhb1JiRUhTeVI5cU5VV2hJTDk3T25UdjI5K1JHRlowZWZ5QnhpK0RkMExNcXN4ZGIvclVVV052bVdtRitScDNEZz09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.22/zaowuai-1.0.22-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUxva2F4bUtXamFrMVdPYkQ2Vm9nbkRsdDVlZHlkdFpYWWhOVjh6SE1sU1FDOGM5WmtGU0hLRmlZZnFXYVpneEF5VGRsU3hrTTBtcVlNaktwTnNKZGdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzgwMDY0CWZpbGU6emFvd3VhaS0xLjAuMjIteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMgpQU3NGNG9pZm5iR1VDSE8wZzVCQi9xNlZuRU9VR0x0NnFOQWVhekNrZkI4YnRWd1R0MnMyTjhpTm91czdkYW9ZVEt4TXUyVWJ3TERoMVBKYzEvbHdEQT09Cg=="
     }
   }
 }
