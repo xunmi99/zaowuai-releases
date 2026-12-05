@@ -1,10 +1,10 @@
 {
-  "version": "1.0.23",
-  "notes": "修复 Qwen4 GGUF 图片识别开关无法发现同目录视觉组件。增加 Qwen4-35B-A3B 的 Compact、Balanced、Ultra .strata 档位支持。",
+  "version": "1.0.27",
+  "notes": "改进 Qwen4-35B-A3B GGUF 分片识别与模型准备，修复配套 F16/BF16 视觉组件识别。创作工作台和短剧支持自动压缩超限参考图，短剧镜头支持手动管理参考图。移除提示词 8000 字限制。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.23/zaowuai-1.0.23-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcU9aN2ZzdTVBNlI3dU1Gci8zaWlhN0lsRmJMak5tbVlkcjY2V3F1aWs5OGN4T2xicjlJUFk2MmJLZDhCUm1oME45SHR6czdxd1lBOVh4K1FFTGNDRFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM3MDM2CWZpbGU6emFvd3VhaS0xLjAuMjMteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yMwpjZ0ZGeW1rQlJ6YlRYTmowRXhoZjlnNHFEOVUvaElKTGN4dk9QYi9GcFRkeXlJTk5tNUduQ1lZT0ZoVHBMd2lDWVRnVXJHRHhPRUZqRjN3ZS9CdGxEUT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.27/zaowuai-1.0.27-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUM0eVN3U3diZm1ldkFIckN0dVdkUmpYQVN0RVFhOEpqam5vbWwza1hweVNaMUVCRENyd3ZHMHFrQWVIaTh4QUxXRXZlNkhoNk9jT1FoNFl1cjZ1blEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4NDQwCWZpbGU6emFvd3VhaS0xLjAuMjcteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4yNwpObzRmV2hZdkRtUVF3dm00OHFsRnR3QmFtcXRNS1h5L1k3NFExd1RQd1F2b2ozR1oxRjhRZTVNT1Z6ak5GMzRWRzlTYXRKKy9hbUFtRDlzMHNWREJCQT09Cg=="
     }
   }
 }
