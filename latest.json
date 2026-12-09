@@ -1,10 +1,10 @@
 {
-  "version": "1.0.30",
-  "notes": "造物AI 1.0.30 Windows x64，包含微信登录续期与短剧工作台的最新改动。安装包内置 WebView2 离线运行库。",
+  "version": "1.0.31",
+  "notes": "- Windows 安装包内置 FFmpeg、FFprobe、Whisper 和 Silero VAD。短剧首次识别字幕时无需下载模型，本地即可完成字幕识别、时间线预览和 MP4 导出。\n- 修复部分 Windows 客户机导出短剧时，第一镜转码无法创建中间文件的问题。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.30/zaowuai-1.0.30-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcU5weTMrNlhiZE15cmxPdnNFTGUxV3p6MnB3TmxVeDYvNCtucng4VU9zU3hDUFVGUi9Nd1Y5WWdYWWIrSWtoRWljUWlPcGgrdUsrUWdYYytyWXB1ckFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzk1NzI5CWZpbGU6emFvd3VhaS0xLjAuMzAteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMApIYlV6MmlNMFV4SmFnMlN6QXM2bGFjOUlXTjBNZW0zT1hHQjVONkQ2VVpwR2hmc1dWN3FDS0MzNHQzaFhHTHBOelZvWWxTUEtJdkJGdUtRRXM5dnBCQT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.31/zaowuai-1.0.31-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUlsaXFFL21KbEhrV0Fkd1J5Rjk4am5PVzkxK0ZSc2E0aElkZS9TWGs3Vk5rcXM4cG9CV0F4MTZLY1hhYjRPTkVTZ1YzUEdKa3M0cWRyaVVnNkFjcWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0NDQ0CWZpbGU6emFvd3VhaS0xLjAuMzEteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMQptTmRGazV6bms1TXB3eHU4cWVoeW5KQjFTeGRtSU1KMzZlelVFTkd0TEx1c3RQbXc0Y0E1Wk02dTIzNTkwekt0Wjl0SFBqVDJUQ2wrSG9ocG85b2ZCUT09Cg=="
     }
   }
 }
