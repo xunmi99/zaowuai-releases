@@ -1,10 +1,10 @@
 {
-  "version": "1.0.31",
-  "notes": "- Windows 安装包内置 FFmpeg、FFprobe、Whisper 和 Silero VAD。短剧首次识别字幕时无需下载模型，本地即可完成字幕识别、时间线预览和 MP4 导出。\n- 修复部分 Windows 客户机导出短剧时，第一镜转码无法创建中间文件的问题。",
+  "version": "1.0.32",
+  "notes": "- Windows 离线安装包从约 1.60 GB 缩小到 1.43 GB，包含本地推理、字幕识别和视频处理组件。\n- 更新用户协议，增加 MiniMax H3 使用条款及可离线查阅的许可原文。已同意旧版协议的用户需要重新确认。\n- 优化软件更新窗口，显示版本说明、下载进度和失败重试入口。\n- H3 视频和 Qwen Image 工作流兼容新旧 LoRA 文件名，已有模型目录可以直接使用。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.31/zaowuai-1.0.31-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUlsaXFFL21KbEhrV0Fkd1J5Rjk4am5PVzkxK0ZSc2E0aElkZS9TWGs3Vk5rcXM4cG9CV0F4MTZLY1hhYjRPTkVTZ1YzUEdKa3M0cWRyaVVnNkFjcWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA0NDQ0CWZpbGU6emFvd3VhaS0xLjAuMzEteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMQptTmRGazV6bms1TXB3eHU4cWVoeW5KQjFTeGRtSU1KMzZlelVFTkd0TEx1c3RQbXc0Y0E1Wk02dTIzNTkwekt0Wjl0SFBqVDJUQ2wrSG9ocG85b2ZCUT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.32/zaowuai-1.0.32-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUhWSzNab1orVkVydnVRYW1oVExVTW5LOUJhQ0NIajVDeUphcGE5R1BtNUFlTXlmajg4MGx4Z1lwVmZLVTBPM2h5RnVHVDVUTG5xblltMkU4U3VGWGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk2ODkwCWZpbGU6emFvd3VhaS0xLjAuMzIteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMgpnT0szaW1VVVVITnlSQ3hjMUxTUzdWU3BmaXE0ZDl5elkzNGlVblcxUVlFY0t5Z2ExaXBqajVQa1hqLzNYMHg0M3U0cDFoMnVjYUFRYUxJQ0RTVmZCQT09Cg=="
     }
   }
 }
