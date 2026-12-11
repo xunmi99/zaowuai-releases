@@ -1,10 +1,10 @@
 {
-  "version": "1.0.32",
-  "notes": "- Windows 离线安装包从约 1.60 GB 缩小到 1.43 GB，包含本地推理、字幕识别和视频处理组件。\n- 更新用户协议，增加 MiniMax H3 使用条款及可离线查阅的许可原文。已同意旧版协议的用户需要重新确认。\n- 优化软件更新窗口，显示版本说明、下载进度和失败重试入口。\n- H3 视频和 Qwen Image 工作流兼容新旧 LoRA 文件名，已有模型目录可以直接使用。",
+  "version": "1.0.33",
+  "notes": "- 短剧工作室支持一键生成成片，按基础设定图、变体图、关键帧和视频的顺序执行。旧项目缺少基础设定时会自动补齐，并复用已有基础卡。\n- 人物、场景、道具和变体的文字资料支持单项或批量重写，可切回上一版。已采用的图片、设定图提示词和变体关联会保留。\n- 支持返回调整风格和分镜，已有关键帧、视频也可以勾选后再次批量生成。\n- 改进短剧对白处理，避免把表演提示、人物关系和背景说明当作台词。自动制作优先生成镜头实际需要的设定图。\n- 修复旧版 ComfyUI 整合目录的识别，改善启动时的登录体验和 Windows 窗口边框的主题颜色。\r\n- 改善较矮窗口的侧栏布局，为聊天和工作区记录留出更多空间。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.32/zaowuai-1.0.32-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUhWSzNab1orVkVydnVRYW1oVExVTW5LOUJhQ0NIajVDeUphcGE5R1BtNUFlTXlmajg4MGx4Z1lwVmZLVTBPM2h5RnVHVDVUTG5xblltMkU4U3VGWGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODk2ODkwCWZpbGU6emFvd3VhaS0xLjAuMzIteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMgpnT0szaW1VVVVITnlSQ3hjMUxTUzdWU3BmaXE0ZDl5elkzNGlVblcxUVlFY0t5Z2ExaXBqajVQa1hqLzNYMHg0M3U0cDFoMnVjYUFRYUxJQ0RTVmZCQT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.33/zaowuai-1.0.33-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUZHZ1NnYk0wMFJkQWdaM2FhVDJjTFdaTTVLNDVWbSt4UVFrZ3V6VVRyNi9qRGNnMHpVd1lFR3dpdjJ6RzBHU1pSYWpYSzhCSlZPWVZCREk3Ky8veHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgxNjI2CWZpbGU6emFvd3VhaS0xLjAuMzMteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMwowM3Y0MEhBbjltZ01iRjNSS2lDRi82WlY5dmg3SmNxYzR3UnBHdzRNak9zNTk3MXUxdlo0cnErS1dvdmI0NHErMDhraWVuK016V2dhZktVN2o3TkJCZz09Cg=="
     }
   }
 }
