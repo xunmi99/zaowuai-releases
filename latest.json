@@ -1,10 +1,10 @@
 {
-  "version": "1.0.33",
-  "notes": "- 短剧工作室支持一键生成成片，按基础设定图、变体图、关键帧和视频的顺序执行。旧项目缺少基础设定时会自动补齐，并复用已有基础卡。\n- 人物、场景、道具和变体的文字资料支持单项或批量重写，可切回上一版。已采用的图片、设定图提示词和变体关联会保留。\n- 支持返回调整风格和分镜，已有关键帧、视频也可以勾选后再次批量生成。\n- 改进短剧对白处理，避免把表演提示、人物关系和背景说明当作台词。自动制作优先生成镜头实际需要的设定图。\n- 修复旧版 ComfyUI 整合目录的识别，改善启动时的登录体验和 Windows 窗口边框的主题颜色。\r\n- 改善较矮窗口的侧栏布局，为聊天和工作区记录留出更多空间。",
+  "version": "1.0.34",
+  "notes": "- 短剧一键制作会在生成视频前，按已采用的参考图和分镜校准 H3 提示词。项目重开后可复用仍有效的校准，修改镜头后只重新校准受影响的镜头。\n- 改进短剧对白识别和时长分配，避免把人物关系、背景或表演说明当作台词，保留完整的原文对白。\n- 改进创作工作台的 H3 参考视频处理，按工作流要求适配帧率和时长，支持复用已添加的视频参考。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.33/zaowuai-1.0.33-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUZHZ1NnYk0wMFJkQWdaM2FhVDJjTFdaTTVLNDVWbSt4UVFrZ3V6VVRyNi9qRGNnMHpVd1lFR3dpdjJ6RzBHU1pSYWpYSzhCSlZPWVZCREk3Ky8veHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTgxNjI2CWZpbGU6emFvd3VhaS0xLjAuMzMteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zMwowM3Y0MEhBbjltZ01iRjNSS2lDRi82WlY5dmg3SmNxYzR3UnBHdzRNak9zNTk3MXUxdlo0cnErS1dvdmI0NHErMDhraWVuK016V2dhZktVN2o3TkJCZz09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.34/zaowuai-1.0.34-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUFGK0xyNXJnZncxMm5yeUpOblpDWTFVeFpqcnpqYXEyZ0Vuc09yTHZFTkI3cWRTT0hoY3p0UGlCMFdSbTdIbW5qMnRNeVYwVnBZZFkwcWIwSy9vaGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc4NzQxCWZpbGU6emFvd3VhaS0xLjAuMzQteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNApuK3ovV09UUzhYb2Evek9tKzdSM0djRFFKTGo2Y3E4YkNWTjZQTjgrdDdlVjN4Zk5xWktqZzZjb2p5Wm1DTWN5ZUx6ZUNoRjAxMlZla3BWOGlQSXlEQT09Cg=="
     }
   }
 }
