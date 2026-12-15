@@ -1,10 +1,10 @@
 {
-  "version": "1.0.34",
-  "notes": "- 短剧一键制作会在生成视频前，按已采用的参考图和分镜校准 H3 提示词。项目重开后可复用仍有效的校准，修改镜头后只重新校准受影响的镜头。\n- 改进短剧对白识别和时长分配，避免把人物关系、背景或表演说明当作台词，保留完整的原文对白。\n- 改进创作工作台的 H3 参考视频处理，按工作流要求适配帧率和时长，支持复用已添加的视频参考。",
+  "version": "1.0.35",
+  "notes": "- 短剧支持按剧情节拍组织分镜，保留镜头对应的原文、对白时长和画面提示，并按实际镜头数量安排故事板布局。\n- 故事板可直接预览和放大，旧项目已采用的分镜图也可以合成预览。\n- 场次规划会把剧本节拍、美术设定和导演走位带入分镜。续写下一集时沿用上集的实际结尾和已有设定。\n- 改进短剧对白识别与音轨字幕对齐。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.34/zaowuai-1.0.34-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUFGK0xyNXJnZncxMm5yeUpOblpDWTFVeFpqcnpqYXEyZ0Vuc09yTHZFTkI3cWRTT0hoY3p0UGlCMFdSbTdIbW5qMnRNeVYwVnBZZFkwcWIwSy9vaGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDc4NzQxCWZpbGU6emFvd3VhaS0xLjAuMzQteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNApuK3ovV09UUzhYb2Evek9tKzdSM0djRFFKTGo2Y3E4YkNWTjZQTjgrdDdlVjN4Zk5xWktqZzZjb2p5Wm1DTWN5ZUx6ZUNoRjAxMlZla3BWOGlQSXlEQT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.35/zaowuai-1.0.35-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUY0YVBHemM1VUEvU1pjcUtwbjkxNjR2azFQNU0xSnlCYS8yUjNrZEUzSEZIdW9aVmFLWXhPZDBxa2xwdHgzc2lNcGZXSjFoeFU1MnVMdTZUODhIRXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxMDgzCWZpbGU6emFvd3VhaS0xLjAuMzUteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNQo0TmtWbUpRa01rK3JMZXU1c3hSUDNPM3dJZkEzdnpNY2JIZ2E0dHFHcDBwMDhtOEtqcWpMR1dkS29UNDhwcVFqeXZabTYxSzg4NU5FMkRWdkwvcGdDUT09Cg=="
     }
   }
 }
