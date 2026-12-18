@@ -1,10 +1,10 @@
 {
-  "version": "1.0.35",
-  "notes": "- 短剧支持按剧情节拍组织分镜，保留镜头对应的原文、对白时长和画面提示，并按实际镜头数量安排故事板布局。\n- 故事板可直接预览和放大，旧项目已采用的分镜图也可以合成预览。\n- 场次规划会把剧本节拍、美术设定和导演走位带入分镜。续写下一集时沿用上集的实际结尾和已有设定。\n- 改进短剧对白识别与音轨字幕对齐。",
+  "version": "1.0.36",
+  "notes": "- 对话支持直接发起生图和视频生成，可选择工作流和生成参数，生成结果在对话中查看。\n- 新增启动模式选择，可启动本地模型、ComfyUI、两者协同工作，或直接进入工作区。\n- 改进 ComfyUI 任务处理、本地模型的推理选项以及短剧工作流。\n- 优化离线运行环境打包，更新时按运行环境内容判断是否需要新建回退快照。",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.35/zaowuai-1.0.35-x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUY0YVBHemM1VUEvU1pjcUtwbjkxNjR2azFQNU0xSnlCYS8yUjNrZEUzSEZIdW9aVmFLWXhPZDBxa2xwdHgzc2lNcGZXSjFoeFU1MnVMdTZUODhIRXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzIxMDgzCWZpbGU6emFvd3VhaS0xLjAuMzUteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNQo0TmtWbUpRa01rK3JMZXU1c3hSUDNPM3dJZkEzdnpNY2JIZ2E0dHFHcDBwMDhtOEtqcWpMR1dkS29UNDhwcVFqeXZabTYxSzg4NU5FMkRWdkwvcGdDUT09Cg=="
+      "url": "https://gh-proxy.org/https://github.com/xunmi99/zaowuai-releases/releases/download/v1.0.36/zaowuai-1.0.36-x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWlQ5Ui9WK3RmcUJFWkwxejRkNlluZzNaT3lsMFQ3RGV4S1BRaFphVmFNeTNaT1FQOHJFSHlveGFvOEVSbmV2Qkl5MHFRN0NoUGgvL0JKd3hwb2I3ZXluZzVsdFZ3ZkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg4NzYwCWZpbGU6emFvd3VhaS0xLjAuMzYteDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMC4zNgphOWJ3Smc0cXd6VlRjN1ZOWU9xYVJpQit2cVdTL0cvZ2dLUlpubzZtcllLZjcwdmc2NzFiOVFMZWppaDlBVmE5WmRWTlMva25nSU9JY2dXeGNCb1VBQT09Cg=="
     }
   }
 }
